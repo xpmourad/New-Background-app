@@ -1,0 +1,5 @@
+{
+  "name": "AI Background Remover",
+  "description": "An application that uses AI to remove the background from an image with perfect quality, similar to a feature in Android Studio. Upload an image, and let the AI do the rest.",
+  "requestFramePermissions": []
+}
